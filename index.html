@@ -7,19 +7,18 @@
 </head>
 
 <body>
-    <form id="todo-list">
+    <form id="todo-form">
         <fieldset>
             <label for="title">Nova tarefa</label>
-            <input
-                type="text"
-                id="title"
-                name="title"
-                
-                />
+            <input id="title" name="title" required />
         </fieldset>
 
-        <button type="button">Adicionar</button>
+        <button type="submit">Adicionar</button>
     </form>
+
+    <ul id="todo-list">
+
+    </ul>
 
     <script src="script.js"></script>
 
